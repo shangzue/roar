@@ -1,0 +1,73 @@
+body {
+font-family: Arial, Helvetica, sans-serif;
+color:rgb(1, 1, 66);
+}
+
+#wrapper {
+width: 70%;
+margin: auto;
+padding: 5px;
+clear: both;
+text-align: justify;
+}
+
+header {
+    color:rgb(1, 1, 66);
+    text-align: center;
+    background-color: rgb(255, 203, 235);
+    margin: auto;
+    padding: 5px;
+    text-shadow:  1px 1px 5px rgb(179, 179, 179);
+
+}
+
+img {
+  float: left;
+  max-width: 400px;
+  height: auto;
+}
+
+.pix1 {
+  float: right;
+  max-width: 400px;
+  height: auto;
+  margin: 10px 0 10px 20px;  
+}
+
+#tagline {
+    font-style: italic;
+    color: rgb(1, 1, 66);
+}
+
+nav {
+    width: 30%;
+    float: right;
+    padding: 10px;
+    text-align:left;
+    background-color:rgb(241, 233, 224);
+    margin: 10px;
+}
+
+nav a {
+  color:crimson;
+  background-color: transparent;
+  padding: 5px;
+}
+
+nav a:hover {
+  background-color: lightblue; 
+}
+
+nav a:visited {
+  color:rgb(1, 1, 66)
+}
+
+footer {
+    text-align: center;
+    background-color:rgb(255, 203, 235);
+    margin: auto;
+    padding: 2px;
+    color:rgb(1, 1, 66); 
+    text-shadow:  2px 2px 5px gray;
+
+}
